@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Le-blunt Salon | Unisex Family Salon in Nungambakkam, Chennai</title>
+  <meta name="description" content="Le-blunt Salon (Unisex Family Salon) on New Tank Street, Nungambakkam, Chennai. Rated 4.8 ★ across 69 Google Reviews for precision haircuts, colour, spa, and family grooming." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Custom Editorial Luxury Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            alabaster: '#FAF8F5',
+            champagne: '#E8E2D6',
+            champagneSoft: '#F4F0E8',
+            obsidian: {
+              DEFAULT: '#141417',
+              deep: '#0E0E11',
+              soft: '#222228'
+            },
+            slateMuted: '#5B5B66',
+            gold: {
+              DEFAULT: '#C69B2B',
+              bright: '#DFB942',
+              dark: '#9E791B',
+              light: '#EDD279',
+              soft: '#FBF6E8'
+            },
+            emeraldLive: {
+              DEFAULT: '#10B981',
+              dark: '#059669',
+              soft: '#ECFDF5'
+            }
+          },
+          fontFamily: {
+            display: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
+          },
+          boxShadow: {
+            editorial: '0 10px 34px -14px rgba(20, 20, 23, 0.08)',
+            editorialHover: '0 18px 42px -12px rgba(20, 20, 23, 0.14)',
+            goldGlow: '0 10px 26px -6px rgba(198, 155, 43, 0.35)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Fluid Editorial Typography */
+    .hero-headline {
+      font-size: clamp(2.1rem, 4.8vw, 3.75rem);
+      line-height: 1.09;
+    }
+    .section-heading {
+      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
+      line-height: 1.15;
+    }
+
+    /* Subtle Studio Texture */
+    .bg-editorial-dots {
+      background-color: #FAF8F5;
+      background-image: radial-gradient(rgba(198, 155, 43, 0.14) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    /* Hide scrollbar for horizontally scrollable mobile pills */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* ==================== 1. PRESTIGIOUS CINEMATIC OPENING ==================== */
+    #introOverlay {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      overflow: hidden;
+      pointer-events: auto;
+    }
+
+    .curtain-panel {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 50.25%;
+      background: linear-gradient(180deg, #0E0E11 0%, #161513 50%, #0B0B0E 100%);
+      transition: transform 0.95s cubic-bezier(0.77, 0, 0.175, 1);
+      will-change: transform;
+    }
+    .curtain-left {
+      left: 0;
+      border-right: 1px solid rgba(223, 185, 66, 0.32);
+    }
+    .curtain-right {
+      right: 0;
+      border-left: 1px solid rgba(223, 185, 66, 0.32);
+    }
+
+    #introOverlay.curtains-open .curtain-left {
+      transform: translateX(-100%);
+    }
+    #introOverlay.curtains-open .curtain-right {
+      transform: translateX(100%);
+    }
+
+    .intro-centerpiece {
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    #introOverlay.curtains-open .intro-centerpiece,
+    #introOverlay.curtains-open #skipIntroBtn {
+      opacity: 0;
+      transform: scale(0.96);
+      pointer-events: none;
+    }
+
+    /* Animated Circular Scissors Emblem */
+    .crest-draw {
+      stroke-dasharray: 260;
+      stroke-dashoffset: 260;
+      animation: drawCrest 1.15s cubic-bezier(0.22, 1, 0.36, 1) 0.12s forwards;
+    }
+    @keyframes drawCrest {
+      to {
+        stroke-dashoffset: 0;
+      }
+    }
+
+    /* Expanding Gold Hairline */
+    .gold-divider-line {
+      transform: scaleX(0);
+      transform-origin: center;
+      animation: expandGoldLine 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+    }
+    @keyframes expandGoldLine {
+      to {
+        transform: scaleX(1);
+      }
+    }
+
+    /* Text Entrance & Metallic Shimmer */
+    .intro-rise-1 {
+      opacity: 0;
+      transform: translateY(16px);
+      animation: riseFade 0.72s cubic-bezier(0.22, 1, 0.36, 1) 0.72s forwards;
+    }
+    .intro-rise-2 {
+      opacity: 0;
+      transform: translateY(12px);
+      animation: riseFade 0.72s cubic-bezier(0.22, 1, 0.36, 1) 1.02s forwards;
+    }
+    @keyframes riseFade {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .gold-shimmer-text {
+      background: linear-gradient(
+        110deg,
+        #FAF8F5 20%,
+        #EDD279 42%,
+        #DFB942 50%,
+        #EDD279 58%,
+        #FAF8F5 80%
+      );
+      background-size: 220% auto;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: goldShimmer 1.6s ease-in-out 1.05s forwards;
+    }
+    @keyframes goldShimmer {
+      0% { background-position: 200% center; }
+      100% { background-position: -20% center; }
+    }
+
+    /* Hero Staggered Reveal */
+    .hero-reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.7s cubic-bezier(0.22, 1, 0.36, 1), transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    body.hero-revealed .hero-reveal {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    body.hero-revealed .hero-delay-1 { transition-delay: 0.08s; }
+    body.hero-revealed .hero-delay-2 { transition-delay: 0.18s; }
+    body.hero-revealed .hero-delay-3 { transition-delay: 0.28s; }
+    body.hero-revealed .hero-delay-4 { transition-delay: 0.38s; }
+
+    /* Drawer Smooth Slide */
+    .drawer-panel {
+      transition: transform 0.34s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* Sticky Mobile Bar Slide-up */
+    #mobileBottomBar {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.28s ease;
+    }
+
+    /* Toast Entrance */
+    @keyframes toastRise {
+      from { opacity: 0; transform: translate(-50%, 16px); }
+      to { opacity: 1; transform: translate(-50%, 0); }
+    }
+    .toast-animate {
+      animation: toastRise 0.24s ease-out forwards;
+    }
+
+    /* Respect prefers-reduced-motion */
+    @media (prefers-reduced-motion: reduce) {
+      #introOverlay {
+        display: none !important;
+      }
+      .hero-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .crest-draw, .gold-divider-line, .intro-rise-1, .intro-rise-2, .gold-shimmer-text {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+        stroke-dashoffset: 0 !important;
+      }
+    }
+  </style>
+</head>
+
+<body class="bg-alabaster text-obsidian font-sans antialiased selection:bg-gold selection:text-white overflow-x-hidden pb-20 lg:pb-0">
+
+  <!-- ==================== 1. PRESTIGIOUS CINEMATIC OPENING ==================== -->
+  <div id="introOverlay" role="dialog" aria-modal="true" aria-label="Welcome to Le-blunt Salon">
+    <div class="curtain-panel curtain-left"></div>
+    <div class="curtain-panel curtain-right"></div>
+
+    <!-- Skip Intro Button -->
+    <button
+      id="skipIntroBtn"
+      type="button"
+      onclick="finishIntro(true)"
+      class="absolute top-5 right-5 sm:top-7 sm:right-8 z-20 px-4 py-2 rounded-full border border-gold-bright/40 bg-obsidian-deep/70 text-gold-light hover:bg-gold-bright hover:text-obsidian-deep text-xs font-semibold tracking-wider uppercase transition-all cursor-pointer backdrop-blur-xs"
+    >
+      Skip Intro
+    </button>
+
+    <!-- Centerpiece Circular Scissors Crest & Title -->
+    <div class="intro-centerpiece relative z-10 h-full flex flex-col items-center justify-center px-6 text-center select-none">
+      <!-- Signature Le-blunt Circular Scissors Emblem SVG -->
+      <svg viewBox="0 0 120 120" class="w-24 h-24 sm:w-28 sm:h-28 mb-6" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="60" cy="60" r="52" stroke="#DFB942" stroke-width="1.6" class="crest-draw"/>
+        <circle cx="60" cy="60" r="44" stroke="#C69B2B" stroke-width="0.9" stroke-dasharray="3 4" stroke-opacity="0.55"/>
+        <!-- Iconic Diagonal Salon Scissors -->
+        <circle cx="42" cy="82" r="7.5" stroke="#DFB942" stroke-width="2" class="crest-draw"/>
+        <circle cx="78" cy="82" r="7.5" stroke="#DFB942" stroke-width="2" class="crest-draw"/>
+        <path d="M47.5 76L76 34" stroke="#FAF8F5" stroke-width="2.4" stroke-linecap="round" class="crest-draw"/>
+        <path d="M72.5 76L44 34" stroke="#FAF8F5" stroke-width="2.4" stroke-linecap="round" class="crest-draw"/>
+        <circle cx="60" cy="57" r="2.6" fill="#DFB942"/>
+      </svg>
+
+      <!-- Expanding Gold Hairline -->
+      <div class="gold-divider-line w-36 sm:w-52 h-[1px] bg-gradient-to-r from-transparent via-gold-bright to-transparent mb-5"></div>
+
+      <!-- Brand Title -->
+      <h1 class="intro-rise-1 font-display text-3xl sm:text-5xl md:text-6xl font-bold tracking-[0.06em] gold-shimmer-text">
+        LE-BLUNT SALON
+      </h1>
+
+      <!-- Tracked Uppercase Subtitle -->
+      <p class="intro-rise-2 mt-3 text-[11px] sm:text-xs md:text-sm font-semibold tracking-[0.24em] text-gold-light/90 uppercase">
+        UNISEX FAMILY SALON &middot; NUNGAMBAKKAM, CHENNAI
+      </p>
+    </div>
+  </div>
+
+  <!-- ==================== 2. STICKY GLASSMORPHIC NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-alabaster/90 backdrop-blur-md border-b border-champagne">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Le-blunt Circular Scissors SVG Logo -->
+        <a href="#top" class="flex items-center gap-3 group focus:outline-none min-w-0">
+          <div class="w-11 h-11 rounded-full bg-obsidian flex items-center justify-center shadow-sm border-2 border-gold-bright/70 group-hover:scale-105 transition-transform shrink-0">
+            <svg viewBox="0 0 40 40" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="14" cy="27.5" r="2.8" stroke="#DFB942" stroke-width="1.6"/>
+              <circle cx="26" cy="27.5" r="2.8" stroke="#DFB942" stroke-width="1.6"/>
+              <path d="M16 25L25.5 11.5M24 25L14.5 11.5" stroke="#FAF8F5" stroke-width="1.8" stroke-linecap="round"/>
+              <circle cx="20" cy="19" r="1.2" fill="#DFB942"/>
+            </svg>
+          </div>
+          <div class="min-w-0">
+            <div class="flex items-center gap-2">
+              <span class="font-display text-base sm:text-lg font-bold text-obsidian leading-tight tracking-tight truncate">
+                Le-blunt Salon
+              </span>
+              <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emeraldLive-soft text-emeraldLive-dark text-[10px] font-bold">
+                <span class="relative flex h-1.5 w-1.5">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldLive opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-emeraldLive"></span>
+                </span>
+                Open Now
+              </span>
+            </div>
+            <span class="block text-[11px] font-medium text-slateMuted truncate">
+              Unisex Family Salon &middot; Nungambakkam
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slateMuted">
+          <a href="#services" class="hover:text-obsidian transition-colors py-2">Services</a>
+          <a href="#packages" class="hover:text-obsidian transition-colors py-2">Packages</a>
+          <a href="#reviews" class="hover:text-obsidian transition-colors py-2">Reviews</a>
+          <a href="#visit" class="hover:text-obsidian transition-colors py-2">Visit Us</a>
+        </nav>
+
+        <!-- Booking Bag Button & Mobile Menu Toggle -->
+        <div class="flex items-center gap-2.5 shrink-0">
+          <button
+            id="openBookingDrawerBtn"
+            type="button"
+            class="inline-flex items-center gap-2 bg-obsidian hover:bg-gold-dark text-white px-3.5 sm:px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold shadow-sm hover:shadow-md transition-all cursor-pointer"
+            aria-label="Open Booking Bag"
+          >
+            <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+            </svg>
+            <span class="hidden sm:inline">Booking Bag</span>
+            <span id="navBookingBadge" class="inline-flex items-center justify-center min-w-[20px] h-[20px] px-1.5 rounded-full bg-gold-bright text-obsidian text-xs font-bold">
+              0
+            </span>
+          </button>
+
+          <button
+            id="mobileMenuToggle"
+            type="button"
+            class="lg:hidden p-2.5 rounded-xl border border-champagne bg-white text-obsidian hover:bg-champagneSoft transition-colors"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+          >
+            <svg id="hamburgerIcon" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+            </svg>
+            <svg id="closeMenuIcon" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+          </button>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Collapsible Mobile Navigation Drawer -->
+    <div id="mobileMenu" class="hidden lg:hidden bg-white border-t border-champagne shadow-lg">
+      <div class="px-4 py-3 space-y-1">
+        <a href="#services" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-obsidian hover:bg-champagneSoft">Services</a>
+        <a href="#packages" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-obsidian hover:bg-champagneSoft">Packages</a>
+        <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-obsidian hover:bg-champagneSoft">Reviews</a>
+        <a href="#visit" class="mobile-nav-link block px-4 py-3 rounded-xl text-sm font-semibold text-obsidian hover:bg-champagneSoft">Visit Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ==================== 3. HERO SECTION ==================== -->
+    <section class="relative bg-editorial-dots pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-champagne overflow-hidden">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+          <!-- Left Column: Copy & CTAs -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Top Rating + Live Open Pill -->
+            <div class="hero-reveal hero-delay-1 inline-flex flex-wrap items-center gap-2 px-4 py-1.5 rounded-full bg-white border border-champagne shadow-2xs text-xs sm:text-sm font-semibold text-obsidian">
+              <span class="text-gold-bright">★</span>
+              <span>4.8 ★ (69 Google Reviews)</span>
+              <span class="text-champagne">&middot;</span>
+              <span class="inline-flex items-center gap-1.5 text-emeraldLive-dark">
+                <span class="relative flex h-2 w-2">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emeraldLive opacity-75"></span>
+                  <span class="relative inline-flex rounded-full h-2 w-2 bg-emeraldLive"></span>
+                </span>
+                Open Now
+              </span>
+              <span class="text-champagne">&middot;</span>
+              <span class="text-slateMuted">Nungambakkam, Chennai</span>
+            </div>
+
+            <h1 class="hero-reveal hero-delay-2 hero-headline font-display font-bold text-obsidian tracking-tight">
+              Precision Cuts &amp; Effortless Style for the <span class="text-gold italic">Entire Family.</span>
+            </h1>
+
+            <p class="hero-reveal hero-delay-3 text-base sm:text-lg text-slateMuted leading-relaxed max-w-2xl">
+              Personalised unisex hair styling, colour artistry, rejuvenating spa rituals, and crisp grooming for women, men, and kids—all inside a warm, welcoming studio on New Tank Street, Nungambakkam.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="hero-reveal hero-delay-4 flex flex-col sm:flex-row gap-3.5 pt-2">
+              <button
+                type="button"
+                onclick="openBookingDrawer()"
+                class="inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold-dark text-white px-7 py-3.5 rounded-xl font-semibold text-sm sm:text-base shadow-md hover:shadow-lg transition-all cursor-pointer"
+              >
+                Book Appointment
+                <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </button>
+
+              <a
+                href="#services"
+                class="inline-flex items-center justify-center gap-2 bg-white hover:bg-gold-soft text-obsidian border border-champagne hover:border-gold px-7 py-3.5 rounded-xl font-semibold text-sm sm:text-base transition-all"
+              >
+                Explore Service Menu
+                <svg class="w-4 h-4 text-gold-dark" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Bespoke SVG Editorial Luxury Studio Card -->
+          <div class="lg:col-span-5 hero-reveal hero-delay-3">
+            <div class="bg-white rounded-3xl p-5 sm:p-6 shadow-editorialHover border border-champagne space-y-5">
+              <!-- Signature Black & Gold Circular Scissors Crest Panel -->
+              <div class="rounded-2xl bg-gradient-to-br from-obsidian-deep via-obsidian to-[#231F16] p-6 text-alabaster relative overflow-hidden">
+                <svg viewBox="0 0 360 190" class="w-full h-auto" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Le-blunt Salon Unisex Family Salon Crest">
+                  <!-- Subtle Editorial Frame -->
+                  <rect x="14" y="14" width="332" height="162" rx="14" stroke="#DFB942" stroke-opacity="0.28" stroke-width="1"/>
+                  <!-- Signature Circular Gold Crest -->
+                  <circle cx="180" cy="86" r="46" fill="#DFB942" fill-opacity="0.14" stroke="#DFB942" stroke-width="1.8"/>
+                  <circle cx="180" cy="86" r="38" stroke="#C69B2B" stroke-width="1" stroke-dasharray="3 4" stroke-opacity="0.6"/>
+                  <!-- Precision Shears -->
+                  <circle cx="164" cy="107" r="6.5" stroke="#DFB942" stroke-width="2"/>
+                  <circle cx="196" cy="107" r="6.5" stroke="#DFB942" stroke-width="2"/>
+                  <path d="M169 101.5L194.5 63M191 101.5L165.5 63" stroke="#FAF8F5" stroke-width="2.3" stroke-linecap="round"/>
+                  <circle cx="180" cy="84" r="2.2" fill="#DFB942"/>
+                  <!-- Label -->
+                  <text x="180" y="156" text-anchor="middle" fill="#EDD279" font-family="Plus Jakarta Sans, sans-serif" font-size="10" font-weight="700" letter-spacing="3">LE-BLUNT SALON &middot; NUNGAMBAKKAM</text>
+                </svg>
+              </div>
+
+              <!-- Unisex Audience Badge Pills -->
+              <div class="flex flex-wrap items-center justify-center gap-2">
+                <span class="px-3 py-1 rounded-full bg-gold-soft border border-gold/30 text-gold-dark text-xs font-bold">Unisex</span>
+                <span class="px-3 py-1 rounded-full bg-champagneSoft text-obsidian text-xs font-semibold">Women</span>
+                <span class="px-3 py-1 rounded-full bg-champagneSoft text-obsidian text-xs font-semibold">Men</span>
+                <span class="px-3 py-1 rounded-full bg-champagneSoft text-obsidian text-xs font-semibold">Kids</span>
+              </div>
+
+              <!-- 3 Studio Highlights -->
+              <div class="grid grid-cols-3 gap-2.5 pt-1 border-t border-champagne">
+                <div class="text-center pt-2">
+                  <p class="font-display font-bold text-sm sm:text-base text-obsidian">4.8 ★</p>
+                  <p class="text-[11px] text-slateMuted">69 Reviews</p>
+                </div>
+                <div class="text-center pt-2 border-x border-champagne">
+                  <p class="font-display font-bold text-sm sm:text-base text-obsidian">14+</p>
+                  <p class="text-[11px] text-slateMuted">Curated Services</p>
+                </div>
+                <div class="text-center pt-2">
+                  <p class="font-display font-bold text-sm sm:text-base text-obsidian">Daily</p>
+                  <p class="text-[11px] text-slateMuted">10 AM – 9 PM</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. INTERACTIVE UNISEX SERVICE MENU & LIVE SEARCH ==================== -->
+    <section id="services" class="py-16 lg:py-24 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Header & Search Bar -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-7">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Unisex Service Menu</span>
+            <h2 class="mt-1.5 section-heading font-display font-bold text-obsidian">
+              Services &amp; Indicative Starting Rates
+            </h2>
+            <p class="mt-2 text-slateMuted text-sm sm:text-base max-w-xl">
+              Select services for yourself or your family to estimate total session time and send a ready-made WhatsApp booking.
+            </p>
+          </div>
+
+          <!-- Search Input -->
+          <div class="relative w-full md:w-80">
+            <svg class="w-4 h-4 text-slateMuted absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35M11 19a8 8 0 100-16 8 8 0 000 16z"/>
+            </svg>
+            <input
+              id="serviceSearchInput"
+              type="text"
+              placeholder="Search haircut, fade, spa, facial..."
+              class="w-full pl-10 pr-4 py-3 rounded-xl bg-white border border-champagne focus:border-gold focus:ring-2 focus:ring-gold/15 outline-none text-sm transition-all"
+            />
+          </div>
+        </div>
+
+        <!-- Horizontally Scrollable Category Filter Pills on Mobile -->
+        <div id="serviceCategoryPills" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-2 mb-6 -mx-4 px-4 sm:mx-0 sm:px-0 sm:flex-wrap" role="tablist" aria-label="Filter services by category">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- 14 Service Cards Grid -->
+        <div id="serviceMenuGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Empty Search State -->
+        <div id="serviceEmptyState" class="hidden text-center py-12 bg-white rounded-2xl border border-champagne">
+          <p class="font-display text-xl font-bold text-obsidian">No matching services found</p>
+          <p class="text-sm text-slateMuted mt-1">Try another keyword or reset to view all 14 services.</p>
+          <button type="button" onclick="resetServiceFilters()" class="mt-4 px-5 py-2.5 rounded-xl bg-obsidian text-white text-xs font-semibold hover:bg-gold-dark transition-colors cursor-pointer">
+            Reset Filters
+          </button>
+        </div>
+
+        <!-- Indicative Starting Rates Notice -->
+        <div class="mt-8 bg-white border border-champagne rounded-2xl p-4 sm:px-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <p class="text-xs sm:text-sm text-slateMuted">
+            <strong class="text-obsidian">Indicative Starting Rates:</strong> Prices shown are indicative starting studio rates in ₹ INR. Services like Balayage / Fashion Highlights or Keratin Care may vary by hair length and density after consultation.
+          </p>
+          <button
+            type="button"
+            onclick="openBookingDrawer()"
+            class="shrink-0 inline-flex items-center gap-2 bg-obsidian hover:bg-gold-dark text-white px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-colors cursor-pointer"
+          >
+            Review Booking
+            <span id="menuBookingCount" class="px-2 py-0.5 rounded-full bg-gold-bright text-obsidian font-bold text-xs">0</span>
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== 5. CURATED FAMILY & OCCASION PACKAGES ==================== -->
+    <section id="packages" class="py-16 lg:py-24 bg-white border-y border-champagne">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Curated Bundles</span>
+          <h2 class="mt-1.5 section-heading font-display font-bold text-obsidian">
+            Family &amp; Occasion Packages
+          </h2>
+          <p class="mt-2.5 text-slateMuted text-sm sm:text-base">
+            Thoughtfully paired grooming experiences for women, men, and weekend family visits—add any package in one click.
+          </p>
+        </div>
+
+        <!-- 4 Package Tabs -->
+        <div id="packageTabs" class="flex flex-wrap justify-center gap-2.5 mb-8">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Active Package Breakdown Card -->
+        <div id="packageContent" class="bg-alabaster rounded-3xl border border-champagne p-6 sm:p-8 lg:p-10 shadow-editorial">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. THE LE-BLUNT EXPERIENCE & 4.8 ★ REVIEWS ==================== -->
+    <section id="reviews" class="py-16 lg:py-24 bg-alabaster">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-16">
+
+        <!-- 3 Luxury Value Cards -->
+        <div>
+          <div class="text-center max-w-2xl mx-auto mb-10">
+            <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">The Le-blunt Standard</span>
+            <h2 class="mt-1.5 section-heading font-display font-bold text-obsidian">
+              The Le-blunt Experience
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-editorial">
+              <div class="w-11 h-11 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14.121 14.121L19 19m-7-7l7-7m-7 7l-2.879 2.879M12 12L9.121 9.121m0 5.758a3 3 0 10-4.243 4.243 3 3 0 004.243-4.243zm0-5.758a3 3 0 10-4.243-4.243 3 3 0 004.243 4.243z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-xl font-bold text-obsidian">Unisex Precision Specialists</h3>
+              <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+                Experienced stylists trained across women's layered cuts, men's sharp fades, ammonia-free colour, and gentle kids' haircuts.
+              </p>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-editorial">
+              <div class="w-11 h-11 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-xl font-bold text-obsidian">Warm Family-Friendly Studio</h3>
+              <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+                A calm, welcoming Nungambakkam salon where couples, parents, seniors, and kids can relax and get groomed together comfortably.
+              </p>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-editorial">
+              <div class="w-11 h-11 rounded-xl bg-gold-soft text-gold-dark flex items-center justify-center mb-4">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/>
+                </svg>
+              </div>
+              <h3 class="font-display text-xl font-bold text-obsidian">Hygienic Tools &amp; Premium Care</h3>
+              <p class="mt-2 text-sm text-slateMuted leading-relaxed">
+                Sanitized shears and clippers, fresh linens for every guest, and salon-grade hair &amp; skin formulations for lasting results.
+              </p>
+            </article>
+          </div>
+        </div>
+
+        <!-- 4.8 ★ Rating Showcase + 3 Client Reviews -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Rating Breakdown Card -->
+          <div class="lg:col-span-4 bg-white rounded-3xl p-6 sm:p-7 border border-champagne shadow-editorial">
+            <div class="flex items-center gap-4 pb-5 border-b border-champagne">
+              <div class="font-display text-5xl font-bold text-obsidian">4.8</div>
+              <div>
+                <div class="text-gold-bright text-lg tracking-wider leading-none">★★★★★</div>
+                <p class="text-sm font-semibold text-obsidian mt-1.5">69 Google Reviews</p>
+                <p class="text-xs text-slateMuted">Nungambakkam, Chennai</p>
+              </div>
+            </div>
+
+            <div class="mt-5 space-y-2.5 text-xs font-semibold text-slateMuted">
+              <div class="flex items-center gap-3">
+                <span class="w-8 text-obsidian">5 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-champagne overflow-hidden"><div class="h-full bg-gold rounded-full" style="width: 88%;"></div></div>
+                <span class="w-9 text-right text-obsidian">88%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8">4 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-champagne overflow-hidden"><div class="h-full bg-gold-bright rounded-full" style="width: 8%;"></div></div>
+                <span class="w-9 text-right">8%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8">3 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-champagne overflow-hidden"><div class="h-full bg-slate-400 rounded-full" style="width: 2%;"></div></div>
+                <span class="w-9 text-right">2%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8">2 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-champagne overflow-hidden"><div class="h-full bg-slate-400 rounded-full" style="width: 1%;"></div></div>
+                <span class="w-9 text-right">1%</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="w-8">1 ★</span>
+                <div class="flex-1 h-2 rounded-full bg-champagne overflow-hidden"><div class="h-full bg-slate-400 rounded-full" style="width: 1%;"></div></div>
+                <span class="w-9 text-right">1%</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 3 Representative Client Review Cards -->
+          <div class="lg:col-span-8 grid grid-cols-1 md:grid-cols-3 gap-5">
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-2xs flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-gold-bright text-sm tracking-wider">★★★★★</span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-gold-soft text-gold-dark">Women's Cut</span>
+                </div>
+                <p class="text-sm text-obsidian leading-relaxed">
+                  "Loved my layered haircut and nourishing hair spa! The stylist actually listened to how much length I wanted to keep and gave a gorgeous blow-dry finish."
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-champagne text-xs">
+                <p class="font-bold text-obsidian">Priya Narayanan</p>
+                <p class="text-slateMuted">Nungambakkam</p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-2xs flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-gold-bright text-sm tracking-wider">★★★★★</span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-champagneSoft text-obsidian">Men's Grooming</span>
+                </div>
+                <p class="text-sm text-obsidian leading-relaxed">
+                  "Cleanest taper fade and hot-towel beard sculpt around New Tank Street. Hygienic setup, zero rush, and very reasonable pricing."
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-champagne text-xs">
+                <p class="font-bold text-obsidian">Siddharth R.</p>
+                <p class="text-slateMuted">Chennai</p>
+              </div>
+            </article>
+
+            <article class="bg-white rounded-2xl p-6 border border-champagne shadow-2xs flex flex-col justify-between">
+              <div>
+                <div class="flex items-center justify-between mb-3">
+                  <span class="text-gold-bright text-sm tracking-wider">★★★★★</span>
+                  <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-emeraldLive-soft text-emeraldLive-dark">Family Visit</span>
+                </div>
+                <p class="text-sm text-obsidian leading-relaxed">
+                  "Our go-to unisex family salon! We booked the weekend combo for myself, my husband, and our 7-year-old son—super patient and friendly staff."
+                </p>
+              </div>
+              <div class="mt-5 pt-3 border-t border-champagne text-xs">
+                <p class="font-bold text-obsidian">Meenakshi &amp; Family</p>
+                <p class="text-slateMuted">Nungambakkam</p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 8. LOCATION, TIMINGS & QUICK CALLBACK FORM ==================== -->
+    <section id="visit" class="py-16 lg:py-24 bg-white border-t border-champagne">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+          <span class="text-xs font-bold uppercase tracking-widest text-gold-dark">Visit Us</span>
+          <h2 class="mt-1.5 section-heading font-display font-bold text-obsidian">
+            Nungambakkam Studio &amp; Quick Callback
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+
+          <!-- Left: Studio Location Card -->
+          <div class="lg:col-span-5 bg-alabaster rounded-3xl p-6 sm:p-8 border border-champagne space-y-6">
+            <div>
+              <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emeraldLive-soft text-emeraldLive-dark text-xs font-bold mb-3">
+                <span class="w-2 h-2 rounded-full bg-emeraldLive"></span>
+                Open Daily &middot; 10:00 AM – 9:00 PM (Indicative)
+              </span>
+              <h3 class="font-display text-2xl font-bold text-obsidian">Le-blunt Salon</h3>
+              <p class="text-sm text-slateMuted mt-0.5">Unisex Family Salon &middot; Nungambakkam</p>
+            </div>
+
+            <div class="space-y-5">
+              <!-- Address -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white border border-champagne text-gold-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Studio Address</p>
+                  <p class="text-sm text-obsidian font-medium leading-relaxed mt-1">
+                    New Tank Street, Nungambakkam,<br />
+                    Chennai, Tamil Nadu 600034
+                  </p>
+                </div>
+              </div>
+
+              <!-- Clickable Placeholder Phone -->
+              <div class="flex items-start gap-3.5">
+                <div class="w-10 h-10 rounded-xl bg-white border border-champagne text-gold-dark flex items-center justify-center shrink-0">
+                  <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-xs font-bold uppercase tracking-wider text-gold-dark">Phone &amp; WhatsApp</p>
+                  <a href="tel:+919840000000" class="inline-block text-base font-bold text-obsidian hover:text-gold-dark transition-colors mt-1">
+                    +91 98400 00000
+                  </a>
+                  <p class="text-xs text-slateMuted italic mt-0.5">(Placeholder — replace with salon number)</p>
+                </div>
+              </div>
+            </div>
+
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=Le-blunt+Salon+New+Tank+Street+Nungambakkam+Chennai+600034"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="w-full inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold-dark text-white px-5 py-3.5 rounded-xl font-semibold text-sm transition-colors"
+            >
+              <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+              </svg>
+              Get Google Maps Directions
+            </a>
+          </div>
+
+          <!-- Right: Validated Quick Callback / Enquiry Form -->
+          <div class="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-champagne shadow-editorial">
+            <h3 class="font-display text-2xl font-bold text-obsidian mb-1">Quick Callback / Enquiry</h3>
+            <p class="text-sm text-slateMuted mb-6">Need a colour consultation or want to book a family slot? Leave your details below.</p>
+
+            <form id="callbackForm" class="space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cbName" class="block text-xs font-bold uppercase tracking-wider text-slateMuted mb-1.5">Your Name *</label>
+                  <input id="cbName" type="text" required placeholder="e.g. Ananya Krishnan" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-champagne focus:border-gold focus:bg-white outline-none text-sm transition-all" />
+                </div>
+                <div>
+                  <label for="cbPhone" class="block text-xs font-bold uppercase tracking-wider text-slateMuted mb-1.5">Phone Number *</label>
+                  <input id="cbPhone" type="tel" required placeholder="e.g. 98400 00000" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-champagne focus:border-gold focus:bg-white outline-none text-sm transition-all" />
+                </div>
+              </div>
+
+              <div>
+                <label for="cbInterest" class="block text-xs font-bold uppercase tracking-wider text-slateMuted mb-1.5">Service Interest</label>
+                <select id="cbInterest" class="w-full px-4 py-3 rounded-xl bg-alabaster border border-champagne focus:border-gold focus:bg-white outline-none text-sm transition-all">
+                  <option value="Women's Hair & Styling">Women's Hair &amp; Styling</option>
+                  <option value="Men's Cuts & Beard">Men's Cuts &amp; Beard</option>
+                  <option value="Family / Kids Appointment">Family / Kids Appointment</option>
+                  <option value="Colour, Balayage or Keratin">Colour, Balayage or Keratin</option>
+                  <option value="Skin, Facial & Spa">Skin, Facial &amp; Spa</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="cbMessage" class="block text-xs font-bold uppercase tracking-wider text-slateMuted mb-1.5">Message / Preferred Timing *</label>
+                <textarea id="cbMessage" rows="3" required placeholder="e.g. Looking for a Saturday afternoon family slot for 3 people..." class="w-full px-4 py-3 rounded-xl bg-alabaster border border-champagne focus:border-gold focus:bg-white outline-none text-sm transition-all resize-none"></textarea>
+              </div>
+
+              <div id="callbackError" class="hidden text-sm text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-2.5"></div>
+
+              <button type="submit" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-obsidian hover:bg-gold-dark text-white px-8 py-3.5 rounded-xl font-semibold text-sm shadow-sm hover:shadow-md transition-all cursor-pointer">
+                Request Callback
+                <svg class="w-4 h-4 text-gold-light" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </button>
+            </form>
+
+            <!-- Instant Confirmation State -->
+            <div id="callbackSuccess" class="hidden mt-4 p-5 rounded-2xl bg-emeraldLive-soft border border-emeraldLive/30 text-obsidian">
+              <div class="flex items-start gap-3">
+                <svg class="w-6 h-6 text-emeraldLive-dark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                <div>
+                  <h4 class="font-display font-bold text-lg">Callback Request Received</h4>
+                  <p id="callbackSuccessText" class="text-sm text-slateMuted mt-1"></p>
+                  <button type="button" onclick="resetCallbackForm()" class="mt-3 text-xs font-bold underline text-emeraldLive-dark hover:text-obsidian cursor-pointer">
+                    Send another enquiry
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== MINIMAL LUXURY FOOTER ==================== -->
+  <footer class="bg-obsidian-deep text-alabaster/80 pt-12 pb-8">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-white/10">
+        <div>
+          <span class="font-display text-xl font-bold text-white">Le-blunt Salon</span>
+          <p class="text-xs sm:text-sm text-alabaster/60 mt-1">
+            Unisex Family Salon &middot; New Tank Street, Nungambakkam, Chennai 600034
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-5 text-sm">
+          <a href="#services" class="hover:text-gold-light transition-colors">Services</a>
+          <a href="#packages" class="hover:text-gold-light transition-colors">Packages</a>
+          <a href="#reviews" class="hover:text-gold-light transition-colors">Reviews</a>
+          <a href="#visit" class="hover:text-gold-light transition-colors">Visit Us</a>
+          <button
+            type="button"
+            onclick="replayIntro()"
+            class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full border border-gold-bright/40 text-gold-light hover:bg-gold-bright hover:text-obsidian-deep text-xs font-semibold transition-colors cursor-pointer"
+          >
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/>
+            </svg>
+            Replay Opening
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-alabaster/50">
+        <p>&copy; <span id="currentYear"></span> Le-blunt Salon (Unisex Family Salon). All rights reserved.</p>
+        <p>Precision Cuts &amp; Effortless Style for the Entire Family</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== STICKY MOBILE/TABLET QUICK-BOOKING BAR ==================== -->
+  <div id="mobileBottomBar" class="fixed bottom-0 inset-x-0 z-30 lg:hidden translate-y-full opacity-0 pointer-events-none bg-obsidian text-white border-t border-gold-bright/35 px-4 py-3 shadow-2xl">
+    <div class="flex items-center justify-between gap-3 max-w-lg mx-auto">
+      <div class="min-w-0">
+        <p class="text-xs text-gold-light font-semibold">
+          <span id="mobileBarCount">0 services</span> &middot; <span id="mobileBarMins">0 mins</span>
+        </p>
+        <p id="mobileBarTotal" class="font-display font-bold text-base text-white">₹0</p>
+      </div>
+      <button
+        type="button"
+        onclick="openBookingDrawer()"
+        class="shrink-0 bg-gold-bright hover:bg-gold text-obsidian font-bold text-xs px-5 py-2.5 rounded-xl transition-colors cursor-pointer"
+      >
+        Review Booking &rarr;
+      </button>
+    </div>
+  </div>
+
+  <!-- ==================== 7. SLIDE-OVER WHATSAPP APPOINTMENT DRAWER ==================== -->
+  <div id="bookingDrawerOverlay" class="fixed inset-0 z-50 hidden" aria-hidden="true">
+    <div class="absolute inset-0 bg-obsidian-deep/55 backdrop-blur-xs" onclick="closeBookingDrawer()"></div>
+
+    <aside id="bookingDrawerPanel" class="drawer-panel translate-x-full absolute right-0 top-0 bottom-0 w-full sm:max-w-[460px] bg-alabaster shadow-2xl flex flex-col">
+      <!-- Drawer Header -->
+      <div class="px-6 py-5 bg-obsidian text-white flex items-center justify-between shrink-0">
+        <div>
+          <h2 class="font-display text-xl font-bold">Your Booking Bag</h2>
+          <p class="text-xs text-gold-light mt-0.5">Le-blunt Salon &middot; Nungambakkam</p>
+        </div>
+        <button type="button" onclick="closeBookingDrawer()" class="p-2 rounded-xl hover:bg-white/10 transition-colors cursor-pointer" aria-label="Close Booking Drawer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Drawer Scrollable Body -->
+      <div class="flex-1 overflow-y-auto p-5 sm:p-6 space-y-5">
+
+        <!-- Selected Services / Packages List -->
+        <div id="drawerItemsList" class="space-y-2.5"></div>
+
+        <!-- Empty State -->
+        <div id="drawerEmptyState" class="text-center py-9 bg-white rounded-2xl border border-champagne px-4">
+          <p class="font-display font-bold text-lg text-obsidian">Your booking bag is empty</p>
+          <p class="text-xs text-slateMuted mt-1">Add services from our unisex menu or select a curated family package.</p>
+          <button type="button" onclick="closeBookingDrawer(); document.getElementById('services').scrollIntoView({behavior:'smooth'});" class="mt-4 px-4 py-2 rounded-xl bg-obsidian text-white text-xs font-semibold hover:bg-gold-dark transition-colors cursor-pointer">
+            Explore Service Menu
+          </button>
+        </div>
+
+        <!-- Totals & Session Duration -->
+        <div id="drawerSummaryBox" class="hidden bg-white rounded-2xl p-4 border border-champagne space-y-2">
+          <div class="flex items-center justify-between text-sm">
+            <span class="text-slateMuted">Indicative Subtotal</span>
+            <span id="drawerTotalAmount" class="font-display font-bold text-xl text-obsidian">₹0</span>
+          </div>
+          <div class="flex items-center justify-between text-xs text-slateMuted pt-1 border-t border-champagne">
+            <span>Estimated Session Time</span>
+            <span id="drawerTotalDuration" class="font-semibold text-obsidian">0 mins</span>
+          </div>
+        </div>
+
+        <!-- Booking Details Form & Live WhatsApp Preview -->
+        <div id="drawerFormBox" class="hidden bg-white rounded-2xl p-5 border border-champagne space-y-3.5">
+          <h3 class="font-display font-bold text-base text-obsidian">Appointment Preferences</h3>
+
+          <div>
+            <label for="bkName" class="block text-xs font-semibold text-slateMuted mb-1">Customer Name</label>
+            <input id="bkName" type="text" placeholder="e.g. Kavitha / Rahul" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm" />
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <label for="bkGuestCategory" class="block text-xs font-semibold text-slateMuted mb-1">Guest Category</label>
+              <select id="bkGuestCategory" class="w-full px-3 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm">
+                <option value="Women">Women</option>
+                <option value="Men">Men</option>
+                <option value="Kids">Kids</option>
+                <option value="Family Group">Family Group</option>
+              </select>
+            </div>
+            <div>
+              <label for="bkDay" class="block text-xs font-semibold text-slateMuted mb-1">Preferred Day</label>
+              <select id="bkDay" class="w-full px-3 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm">
+                <option value="Today">Today</option>
+                <option value="Tomorrow">Tomorrow</option>
+                <option value="This Weekend">This Weekend</option>
+                <option value="Custom Date">Custom Date</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Conditional Custom Date Input -->
+          <div id="customDateWrap" class="hidden">
+            <label for="bkCustomDate" class="block text-xs font-semibold text-slateMuted mb-1">Select Date</label>
+            <input id="bkCustomDate" type="date" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm" />
+          </div>
+
+          <div>
+            <label for="bkSlot" class="block text-xs font-semibold text-slateMuted mb-1">Preferred Time Slot</label>
+            <select id="bkSlot" class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm">
+              <option value="Morning (10AM–1PM)">Morning (10AM–1PM)</option>
+              <option value="Afternoon (1PM–5PM)">Afternoon (1PM–5PM)</option>
+              <option value="Evening (5PM–9PM)">Evening (5PM–9PM)</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="bkNotes" class="block text-xs font-semibold text-slateMuted mb-1">Optional Styling Notes</label>
+            <input id="bkNotes" type="text" placeholder="e.g. Prefer gentle ammonia-free colour..." class="w-full px-3.5 py-2.5 rounded-xl bg-alabaster border border-champagne focus:border-gold outline-none text-sm" />
+          </div>
+
+          <!-- Live Formatted WhatsApp Booking Summary -->
+          <div class="pt-1">
+            <label for="waPreview" class="block text-xs font-bold text-emeraldLive-dark mb-1.5">Live WhatsApp Booking Preview</label>
+            <textarea id="waPreview" readonly rows="8" class="w-full p-3 rounded-xl bg-alabaster border border-champagne text-xs font-mono text-obsidian leading-relaxed focus:outline-none"></textarea>
+          </div>
+
+          <div class="grid grid-cols-2 gap-2.5">
+            <button type="button" onclick="copyWhatsAppMessage()" class="py-2.5 px-3 rounded-xl border border-champagne bg-white hover:bg-champagneSoft text-obsidian text-xs font-bold transition-colors cursor-pointer">
+              Copy Message
+            </button>
+            <a id="sendWhatsAppLink" href="#" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-emeraldLive hover:bg-emeraldLive-dark text-white text-xs font-bold text-center transition-colors">
+              Send on WhatsApp
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </aside>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toastContainer" class="fixed bottom-20 lg:bottom-6 left-1/2 -translate-x-1/2 z-50 hidden">
+    <div class="toast-animate bg-obsidian text-white px-5 py-3 rounded-full shadow-xl text-sm font-medium flex items-center gap-2.5 border border-gold-bright/50">
+      <span class="w-2 h-2 rounded-full bg-gold-bright"></span>
+      <span id="toastText">Added to Booking Bag</span>
+    </div>
+  </div>
+
+  <!-- ==================== VANILLA JAVASCRIPT LOGIC ==================== -->
+  <script>
+    // =========================================================================
+    // 1. CINEMATIC CURTAIN OPENING CONTROLLER
+    // =========================================================================
+    let introTimer = null;
+
+    function startIntro() {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const overlay = document.getElementById('introOverlay');
+
+      if (prefersReduced) {
+        overlay.style.display = 'none';
+        document.body.classList.add('hero-revealed');
+        return;
+      }
+
+      document.body.style.overflow = 'hidden';
+      overlay.style.display = 'block';
+      overlay.classList.remove('curtains-open');
+
+      clearTimeout(introTimer);
+      introTimer = setTimeout(() => finishIntro(false), 2400);
+    }
+
+    function finishIntro(immediate) {
+      clearTimeout(introTimer);
+      const overlay = document.getElementById('introOverlay');
+      overlay.classList.add('curtains-open');
+      document.body.classList.add('hero-revealed');
+
+      setTimeout(() => {
+        overlay.style.display = 'none';
+        document.body.style.overflow = '';
+      }, immediate ? 420 : 950);
+    }
+
+    function replayIntro() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      const overlay = document.getElementById('introOverlay');
+      document.body.classList.remove('hero-revealed');
+      const centerpiece = overlay.querySelector('.intro-centerpiece');
+      const clone = centerpiece.cloneNode(true);
+      centerpiece.parentNode.replaceChild(clone, centerpiece);
+      startIntro();
+    }
+
+    // =========================================================================
+    // 2. 14 UNISEX SERVICES DATA
+    // =========================================================================
+    const SERVICES = [
+      { id: 'women-precision-cut', name: 'Signature Precision Haircut (Women)', category: "Women's Hair & Styling", price: 650, duration: 45, desc: 'Tailored layered, blunt, or textured cut with consultation, wash, and light finish.' },
+      { id: 'blowdry-editorial', name: 'Blow-Dry & Editorial Styling', category: "Women's Hair & Styling", price: 500, duration: 35, desc: 'Smooth volume, soft waves, or sleek salon blow-dry built to last.' },
+      { id: 'men-fade-taper', name: 'Signature Fade / Taper Cut (Men)', category: "Men's Cuts & Beard", price: 300, duration: 30, desc: 'Crisp skin, low, or mid taper fade with clean scissor work and neckline detailing.' },
+      { id: 'beard-sculpt-towel', name: 'Classic Beard Sculpt & Hot Towel', category: "Men's Cuts & Beard", price: 200, duration: 20, desc: 'Precision cheek & jawline shaping finished with a soothing hot towel ritual.' },
+      { id: 'kids-stylish-cut', name: 'Kids Stylish Cut (Under 12)', category: 'Kids & Family', price: 250, duration: 25, desc: 'Patient, friendly, and neat haircut tailored for kids in a comfortable setting.' },
+      { id: 'senior-gentle-cut', name: 'Senior Gentle Cut & Grooming', category: 'Kids & Family', price: 250, duration: 25, desc: 'Unrushed, comfortable classic haircut and tidy grooming for senior guests.' },
+      { id: 'global-hair-colour', name: 'Global Hair Colour (Ammonia-Free)', category: 'Colour & Spa', price: 2200, duration: 90, desc: 'Rich, luminous ammonia-free colour for even coverage and healthy shine.' },
+      { id: 'balayage-highlights', name: 'Balayage / Fashion Highlights', category: 'Colour & Spa', price: 3500, duration: 120, note: 'Custom Quote option', desc: 'Dimensional hand-painted balayage or custom highlights; final quote by hair length.' },
+      { id: 'hair-spa-steam', name: 'Deep Nourishing Hair Spa & Steam', category: 'Colour & Spa', price: 950, duration: 45, desc: 'Restorative scalp massage, deep conditioning mask, and gentle hydration steam.' },
+      { id: 'keratin-smoothening', name: 'Keratin / Smoothening Consultation & Care', category: 'Colour & Spa', price: 3999, duration: 150, desc: 'Frizz-control smoothening treatment tailored to your hair texture and length.' },
+      { id: 'detan-cleanup', name: 'De-Tan & Refreshing Clean-Up', category: 'Skin & Grooming', price: 600, duration: 35, desc: 'Lifts sun tan, clears clogged pores, and restores an even, fresh complexion.' },
+      { id: 'brightening-facial', name: 'Signature Brightening Facial', category: 'Skin & Grooming', price: 1250, duration: 50, desc: 'Multi-step salon facial with relaxing massage for radiant, hydrated skin.' },
+      { id: 'head-neck-massage', name: 'Relaxing Head, Neck & Shoulder Oil Massage', category: 'Skin & Grooming', price: 450, duration: 30, desc: 'Stress-melting warm oil massage to ease tension and nourish the scalp.' },
+      { id: 'eyebrow-threading', name: 'Express Eyebrow Threading & Shaping', category: 'Skin & Grooming', price: 80, duration: 10, desc: 'Clean, symmetrical brow shaping tailored to frame your natural features.' }
+    ];
+
+    const CATEGORIES = [
+      'All',
+      "Women's Hair & Styling",
+      "Men's Cuts & Beard",
+      'Kids & Family',
+      'Colour & Spa',
+      'Skin & Grooming'
+    ];
+
+    // =========================================================================
+    // 3. 4 CURATED FAMILY & OCCASION PACKAGES
+    // =========================================================================
+    const PACKAGES = [
+      {
+        id: 'pkg-women-glow',
+        name: "Women's Signature Glow",
+        badge: 'Best Seller',
+        price: 1850,
+        duration: 110,
+        summary: 'Complete hair renewal pairing a tailored precision cut, deep nourishing spa, and editorial blow-dry finish.',
+        inclusions: [
+          'Signature Precision Haircut (Women)',
+          'Deep Nourishing Hair Spa & Steam',
+          'Blow-Dry & Editorial Styling'
+        ]
+      },
+      {
+        id: 'pkg-men-refresh',
+        name: "Men's Sharp Refresh",
+        badge: 'Most Popular',
+        price: 950,
+        duration: 75,
+        summary: 'Walk out looking razor-sharp with our signature fade, hot-towel beard sculpt, and refreshing de-tan clean-up.',
+        inclusions: [
+          'Signature Fade / Taper Cut (Men)',
+          'Classic Beard Sculpt & Hot Towel',
+          'De-Tan & Refreshing Clean-Up'
+        ]
+      },
+      {
+        id: 'pkg-family-weekend',
+        name: 'Family Weekend Combo',
+        badge: 'Family Value',
+        price: 1050,
+        duration: 90,
+        summary: 'Designed for Nungambakkam families—get everyone styled in one relaxed weekend visit.',
+        inclusions: [
+          '1 Signature Precision Haircut (Women)',
+          '1 Signature Fade / Taper Cut (Men)',
+          '1 Kids Stylish Cut (Under 12)'
+        ]
+      },
+      {
+        id: 'pkg-festive-ready',
+        name: 'Festive & Event Ready',
+        badge: 'Occasion Prep',
+        price: 1650,
+        duration: 85,
+        summary: 'Camera-ready radiance for weddings, parties, and celebrations with styling, facial glow, and brow touch-up.',
+        inclusions: [
+          'Blow-Dry & Editorial Styling',
+          'Signature Brightening Facial',
+          'Express Eyebrow Threading & Shaping'
+        ]
+      }
+    ];
+
+    // Combined lookup map for both individual services & packages
+    const CATALOG_MAP = {};
+    SERVICES.forEach((s) => { CATALOG_MAP[s.id] = { ...s, type: 'service' }; });
+    PACKAGES.forEach((p) => { CATALOG_MAP[p.id] = { ...p, type: 'package' }; });
+
+    // =========================================================================
+    // 4. APPLICATION STATE
+    // =========================================================================
+    let activeCategory = 'All';
+    let searchQuery = '';
+    let activePackageId = 'pkg-women-glow';
+    const bookingBag = {}; // id -> quantity
+    let toastTimer = null;
+
+    // =========================================================================
+    // 5. HELPERS
+    // =========================================================================
+    function formatINR(num) {
+      return '₹' + Number(num).toLocaleString('en-IN');
+    }
+
+    function showToast(msg) {
+      const container = document.getElementById('toastContainer');
+      document.getElementById('toastText').textContent = msg;
+      container.classList.remove('hidden');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => container.classList.add('hidden'), 2600);
+    }
+
+    // =========================================================================
+    // 6. SERVICE MENU RENDERING & FILTERING
+    // =========================================================================
+    function renderCategoryPills() {
+      const el = document.getElementById('serviceCategoryPills');
+      el.innerHTML = CATEGORIES.map((cat) => {
+        const active = cat === activeCategory;
+        return `
+          <button
+            type="button"
+            onclick="setCategory('${cat.replace(/'/g, "\\'")}')"
+            class="shrink-0 px-4 py-2 rounded-full text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+              active
+                ? 'bg-obsidian text-white shadow-xs'
+                : 'bg-white text-slateMuted border border-champagne hover:border-obsidian hover:text-obsidian'
+            }"
+          >
+            ${cat}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function renderServiceMenu() {
+      const grid = document.getElementById('serviceMenuGrid');
+      const empty = document.getElementById('serviceEmptyState');
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = SERVICES.filter((s) => {
+        const matchCat = activeCategory === 'All' || s.category === activeCategory;
+        const matchQ = !q || s.name.toLowerCase().includes(q) || s.desc.toLowerCase().includes(q) || s.category.toLowerCase().includes(q);
+        return matchCat && matchQ;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = '';
+        empty.classList.remove('hidden');
+        return;
+      }
+
+      empty.classList.add('hidden');
+      grid.innerHTML = filtered.map((s) => {
+        const qty = bookingBag[s.id] || 0;
+        return `
+          <article class="bg-white rounded-2xl p-5 border border-champagne hover:border-gold hover:shadow-editorialHover transition-all flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-3">
+                <span class="px-2.5 py-1 rounded-full bg-champagneSoft text-[11px] font-semibold text-obsidian truncate">
+                  ${s.category}
+                </span>
+                <span class="inline-flex items-center gap-1 text-[11px] font-medium text-slateMuted shrink-0">
+                  <svg class="w-3.5 h-3.5 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                  </svg>
+                  ${s.duration} mins
+                </span>
+              </div>
+
+              <h3 class="font-display text-lg font-bold text-obsidian leading-snug">${s.name}</h3>
+              <p class="mt-1.5 text-xs sm:text-sm text-slateMuted leading-relaxed">${s.desc}</p>
+            </div>
+
+            <div class="mt-5 pt-4 border-t border-champagne flex items-center justify-between gap-2">
+              <div>
+                <p class="text-[10px] uppercase tracking-wider font-semibold text-slateMuted">
+                  ${s.note ? s.note : 'Indicative starting'}
+                </p>
+                <p class="font-display font-bold text-base text-obsidian">${formatINR(s.price)}</p>
+              </div>
+
+              ${
+                qty === 0
+                  ? `<button
+                      type="button"
+                      onclick="updateBagQty('${s.id}', 1)"
+                      class="px-3.5 py-2 rounded-xl bg-obsidian hover:bg-gold-dark text-white text-xs font-semibold transition-colors cursor-pointer shrink-0"
+                    >
+                      + Add to Booking
+                    </button>`
+                  : `<div class="inline-flex items-center rounded-xl border border-gold/50 bg-gold-soft overflow-hidden shrink-0">
+                      <button type="button" onclick="updateBagQty('${s.id}', -1)" class="px-2.5 py-1.5 text-obsidian hover:bg-obsidian hover:text-white font-bold text-sm transition-colors cursor-pointer" aria-label="Decrease">−</button>
+                      <span class="px-2.5 py-1.5 text-xs font-bold text-obsidian min-w-[26px] text-center">${qty}</span>
+                      <button type="button" onclick="updateBagQty('${s.id}', 1)" class="px-2.5 py-1.5 text-obsidian hover:bg-obsidian hover:text-white font-bold text-sm transition-colors cursor-pointer" aria-label="Increase">+</button>
+                    </div>`
+              }
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function setCategory(cat) {
+      activeCategory = cat;
+      renderCategoryPills();
+      renderServiceMenu();
+    }
+
+    function resetServiceFilters() {
+      activeCategory = 'All';
+      searchQuery = '';
+      document.getElementById('serviceSearchInput').value = '';
+      renderCategoryPills();
+      renderServiceMenu();
+    }
+
+    // =========================================================================
+    // 7. CURATED FAMILY & OCCASION PACKAGES
+    // =========================================================================
+    function renderPackages() {
+      const tabsEl = document.getElementById('packageTabs');
+      const contentEl = document.getElementById('packageContent');
+
+      tabsEl.innerHTML = PACKAGES.map((p) => {
+        const active = p.id === activePackageId;
+        return `
+          <button
+            type="button"
+            onclick="setActivePackage('${p.id}')"
+            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition-all cursor-pointer ${
+              active
+                ? 'bg-obsidian text-white shadow-sm'
+                : 'bg-alabaster text-slateMuted border border-champagne hover:border-obsidian hover:text-obsidian'
+            }"
+          >
+            ${p.name}
+          </button>
+        `;
+      }).join('');
+
+      const active = PACKAGES.find((p) => p.id === activePackageId) || PACKAGES[0];
+      contentEl.innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-7 space-y-3.5">
+            <span class="inline-block px-3 py-1 rounded-full bg-gold-soft border border-gold/30 text-gold-dark text-xs font-bold">
+              ${active.badge}
+            </span>
+            <h3 class="font-display text-2xl sm:text-3xl font-bold text-obsidian">${active.name}</h3>
+            <p class="text-sm sm:text-base text-slateMuted leading-relaxed">${active.summary}</p>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2 text-xs sm:text-sm font-semibold text-obsidian">
+              <span class="inline-flex items-center gap-1.5">
+                <svg class="w-4 h-4 text-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                </svg>
+                ${active.duration} mins
+              </span>
+              <span class="text-champagne">|</span>
+              <span class="text-gold-dark font-bold text-base">${formatINR(active.price)}</span>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 bg-white rounded-2xl p-6 border border-champagne shadow-2xs">
+            <p class="text-xs font-bold uppercase tracking-wider text-slateMuted mb-3">Package Inclusions</p>
+            <ul class="space-y-2.5 mb-6">
+              ${active.inclusions.map((inc) => `
+                <li class="flex items-start gap-2.5 text-sm text-obsidian">
+                  <svg class="w-4 h-4 text-gold-dark shrink-0 mt-0.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+                  </svg>
+                  <span>${inc}</span>
+                </li>
+              `).join('')}
+            </ul>
+            <button
+              type="button"
+              onclick="addPackageToBag('${active.id}')"
+              class="w-full bg-obsidian hover:bg-gold-dark text-white py-3.5 px-5 rounded-xl font-semibold text-sm shadow-sm transition-colors cursor-pointer"
+            >
+              + Add Package to Booking
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function setActivePackage(id) {
+      activePackageId = id;
+      renderPackages();
+    }
+
+    function addPackageToBag(pkgId) {
+      bookingBag[pkgId] = (bookingBag[pkgId] || 0) + 1;
+      if (pkgId === 'pkg-family-weekend') {
+        document.getElementById('bkGuestCategory').value = 'Family Group';
+      } else if (pkgId === 'pkg-men-refresh') {
+        document.getElementById('bkGuestCategory').value = 'Men';
+      } else if (pkgId === 'pkg-women-glow') {
+        document.getElementById('bkGuestCategory').value = 'Women';
+      }
+      syncBookingUI();
+      showToast(`Added "${CATALOG_MAP[pkgId].name}" to Booking`);
+      openBookingDrawer();
+    }
+
+    // =========================================================================
+    // 8. BOOKING BAG, MOBILE BAR & WHATSAPP DRAWER
+    // =========================================================================
+    function updateBagQty(id, delta) {
+      const current = bookingBag[id] || 0;
+      const next = current + delta;
+      if (next <= 0) {
+        delete bookingBag[id];
+      } else {
+        bookingBag[id] = next;
+        if (current === 0 && delta > 0 && CATALOG_MAP[id]) {
+          showToast(`Added "${CATALOG_MAP[id].name}"`);
+        }
+      }
+      syncBookingUI();
+    }
+
+    function removeBagItem(id) {
+      delete bookingBag[id];
+      syncBookingUI();
+    }
+
+    function syncBookingUI() {
+      const entries = Object.entries(bookingBag);
+      const totalCount = entries.reduce((sum, [, qty]) => sum + qty, 0);
+
+      let totalINR = 0;
+      let totalMins = 0;
+      entries.forEach(([id, qty]) => {
+        const item = CATALOG_MAP[id];
+        if (!item) return;
+        totalINR += item.price * qty;
+        totalMins += item.duration * qty;
+      });
+
+      document.getElementById('navBookingBadge').textContent = totalCount;
+      document.getElementById('menuBookingCount').textContent = totalCount;
+
+      // Sticky Mobile Bottom Quick-Booking Bar
+      const mobileBar = document.getElementById('mobileBottomBar');
+      if (totalCount > 0) {
+        mobileBar.classList.remove('translate-y-full', 'opacity-0', 'pointer-events-none');
+        document.getElementById('mobileBarCount').textContent = `${totalCount} ${totalCount === 1 ? 'item' : 'items'}`;
+        document.getElementById('mobileBarMins').textContent = `~${totalMins} mins`;
+        document.getElementById('mobileBarTotal').textContent = formatINR(totalINR);
+      } else {
+        mobileBar.classList.add('translate-y-full', 'opacity-0', 'pointer-events-none');
+      }
+
+      renderServiceMenu();
+      renderBookingDrawer();
+    }
+
+    function renderBookingDrawer() {
+      const listEl = document.getElementById('drawerItemsList');
+      const emptyEl = document.getElementById('drawerEmptyState');
+      const summaryEl = document.getElementById('drawerSummaryBox');
+      const formEl = document.getElementById('drawerFormBox');
+
+      const entries = Object.entries(bookingBag);
+
+      if (entries.length === 0) {
+        listEl.innerHTML = '';
+        emptyEl.classList.remove('hidden');
+        summaryEl.classList.add('hidden');
+        formEl.classList.add('hidden');
+        return;
+      }
+
+      emptyEl.classList.add('hidden');
+      summaryEl.classList.remove('hidden');
+      formEl.classList.remove('hidden');
+
+      let totalINR = 0;
+      let totalMins = 0;
+
+      listEl.innerHTML = entries.map(([id, qty]) => {
+        const item = CATALOG_MAP[id];
+        if (!item) return '';
+        totalINR += item.price * qty;
+        totalMins += item.duration * qty;
+
+        return `
+          <div class="bg-white rounded-2xl p-3.5 border border-champagne flex items-center justify-between gap-3">
+            <div class="min-w-0">
+              <p class="font-display font-bold text-sm text-obsidian truncate">${item.name}</p>
+              <p class="text-xs font-semibold text-gold-dark mt-0.5">
+                ${formatINR(item.price * qty)} <span class="text-slateMuted font-normal">(${item.duration * qty} mins)</span>
+              </p>
+            </div>
+            <div class="flex items-center gap-1.5 shrink-0">
+              <div class="inline-flex items-center rounded-lg border border-champagne bg-alabaster overflow-hidden">
+                <button type="button" onclick="updateBagQty('${id}', -1)" class="px-2 py-1 text-xs font-bold text-obsidian hover:bg-obsidian hover:text-white cursor-pointer">−</button>
+                <span class="px-2 py-1 text-xs font-bold text-obsidian">${qty}</span>
+                <button type="button" onclick="updateBagQty('${id}', 1)" class="px-2 py-1 text-xs font-bold text-obsidian hover:bg-obsidian hover:text-white cursor-pointer">+</button>
+              </div>
+              <button type="button" onclick="removeBagItem('${id}')" class="p-1.5 text-slateMuted hover:text-red-600 cursor-pointer" aria-label="Remove item">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                </svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      document.getElementById('drawerTotalAmount').textContent = formatINR(totalINR);
+      document.getElementById('drawerTotalDuration').textContent = `~${totalMins} mins`;
+      updateWhatsAppPreview();
+    }
+
+    function updateWhatsAppPreview() {
+      const entries = Object.entries(bookingBag);
+      if (entries.length === 0) return;
+
+      const name = document.getElementById('bkName').value.trim() || '[Your Name]';
+      const guestCat = document.getElementById('bkGuestCategory').value;
+      const daySel = document.getElementById('bkDay').value;
+      const customDate = document.getElementById('bkCustomDate').value;
+      const dayText = daySel === 'Custom Date' ? (customDate || 'Custom Date') : daySel;
+      const slot = document.getElementById('bkSlot').value;
+      const notes = document.getElementById('bkNotes').value.trim();
+
+      let totalINR = 0;
+      let totalMins = 0;
+
+      const lines = entries.map(([id, qty]) => {
+        const item = CATALOG_MAP[id];
+        if (!item) return '';
+        totalINR += item.price * qty;
+        totalMins += item.duration * qty;
+        return `• ${item.name} × ${qty} (${formatINR(item.price * qty)})`;
+      }).join('\n');
+
+      const msg =
+`Hello Le-blunt Salon (Nungambakkam),
+I would like to book an appointment:
+
+Name: ${name}
+Guest Category: ${guestCat}
+Preferred Day: ${dayText}
+Time Slot: ${slot}${notes ? `\nNotes: ${notes}` : ''}
+
+Selected Services / Packages:
+${lines}
+
+Indicative Subtotal: ${formatINR(totalINR)} (Est. ~${totalMins} mins)
+Please confirm slot availability. Thank you!`;
+
+      document.getElementById('waPreview').value = msg;
+      document.getElementById('sendWhatsAppLink').href =
+        'https://wa.me/919840000000?text=' + encodeURIComponent(msg);
+    }
+
+    function copyWhatsAppMessage() {
+      const el = document.getElementById('waPreview');
+      el.select();
+      el.setSelectionRange(0, 99999);
+      try {
+        document.execCommand('copy');
+        showToast('WhatsApp booking message copied!');
+      } catch (err) {
+        showToast('Please select and copy the message manually.');
+      }
+    }
+
+    function openBookingDrawer() {
+      const overlay = document.getElementById('bookingDrawerOverlay');
+      const panel = document.getElementById('bookingDrawerPanel');
+      overlay.classList.remove('hidden');
+      overlay.setAttribute('aria-hidden', 'false');
+      requestAnimationFrame(() => panel.classList.remove('translate-x-full'));
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeBookingDrawer() {
+      const overlay = document.getElementById('bookingDrawerOverlay');
+      const panel = document.getElementById('bookingDrawerPanel');
+      panel.classList.add('translate-x-full');
+      setTimeout(() => {
+        overlay.classList.add('hidden');
+        overlay.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }, 300);
+    }
+
+    // =========================================================================
+    // 9. QUICK CALLBACK FORM VALIDATION
+    // =========================================================================
+    document.getElementById('callbackForm').addEventListener('submit', function (e) {
+      e.preventDefault();
+      const name = document.getElementById('cbName').value.trim();
+      const phone = document.getElementById('cbPhone').value.trim();
+      const interest = document.getElementById('cbInterest').value;
+      const message = document.getElementById('cbMessage').value.trim();
+      const errEl = document.getElementById('callbackError');
+
+      if (!name || !phone || !message) {
+        errEl.textContent = 'Please enter your name, phone number, and a brief message.';
+        errEl.classList.remove('hidden');
+        return;
+      }
+
+      errEl.classList.add('hidden');
+      document.getElementById('callbackForm').classList.add('hidden');
+      document.getElementById('callbackSuccessText').textContent =
+        `Thank you, ${name}! Our Nungambakkam team has noted your enquiry for "${interest}" and will call ${phone} shortly.`;
+      document.getElementById('callbackSuccess').classList.remove('hidden');
+      showToast('Callback request submitted!');
+    });
+
+    function resetCallbackForm() {
+      document.getElementById('callbackForm').reset();
+      document.getElementById('callbackSuccess').classList.add('hidden');
+      document.getElementById('callbackForm').classList.remove('hidden');
+    }
+
+    // =========================================================================
+    // 10. EVENT LISTENERS & INITIALIZATION
+    // =========================================================================
+    document.getElementById('openBookingDrawerBtn').addEventListener('click', openBookingDrawer);
+    document.getElementById('serviceSearchInput').addEventListener('input', (e) => {
+      searchQuery = e.target.value;
+      renderServiceMenu();
+    });
+
+    document.getElementById('bkDay').addEventListener('change', (e) => {
+      const wrap = document.getElementById('customDateWrap');
+      wrap.classList.toggle('hidden', e.target.value !== 'Custom Date');
+      updateWhatsAppPreview();
+    });
+
+    ['bkName', 'bkGuestCategory', 'bkCustomDate', 'bkSlot', 'bkNotes'].forEach((id) => {
+      document.getElementById(id).addEventListener('input', updateWhatsAppPreview);
+      document.getElementById(id).addEventListener('change', updateWhatsAppPreview);
+    });
+
+    const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const hamburgerIcon = document.getElementById('hamburgerIcon');
+    const closeMenuIcon = document.getElementById('closeMenuIcon');
+
+    mobileMenuToggle.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      mobileMenuToggle.setAttribute('aria-expanded', String(!isHidden));
+      hamburgerIcon.classList.toggle('hidden', !isHidden);
+      closeMenuIcon.classList.toggle('hidden', isHidden);
+    });
+
+    document.querySelectorAll('.mobile-nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        mobileMenuToggle.setAttribute('aria-expanded', 'false');
+        hamburgerIcon.classList.remove('hidden');
+        closeMenuIcon.classList.add('hidden');
+      });
+    });
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && !document.getElementById('bookingDrawerOverlay').classList.contains('hidden')) {
+        closeBookingDrawer();
+      }
+    });
+
+    // Initialize Page & Trigger Prestigious Opening
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    renderCategoryPills();
+    renderServiceMenu();
+    renderPackages();
+    renderBookingDrawer();
+    startIntro();
+  </script>
+</body>
+</html>
